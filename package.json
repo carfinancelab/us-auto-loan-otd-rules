@@ -1,0 +1,20 @@
+{
+  "name": "us-auto-loan-otd-rules",
+  "version": "1.0.0",
+  "description": "Open dataset of U.S. 50-state (+ D.C.) auto sales tax & trade-in tax credit rules paired with a zero-dependency TypeScript Out-the-Door (OTD) price and auto loan amortization/prepayment engine.",
+  "type": "module",
+  "main": "src/amortization.ts",
+  "scripts": {
+    "example": "node src/amortization.ts"
+  },
+  "keywords": [
+    "auto-loan",
+    "car-finance",
+    "amortization",
+    "sales-tax",
+    "open-data",
+    "personal-finance"
+  ],
+  "homepage": "https://carfinancelab.com/",
+  "license": "MIT"
+}
